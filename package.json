@@ -1,0 +1,25 @@
+{
+  "name": "arthur-h-lima",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArthurHLima7107/arthur-h-lima.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ArthurHLima7107/arthur-h-lima/issues"
+  },
+  "homepage": "https://github.com/ArthurHLima7107/arthur-h-lima#readme",
+  "dependencies": {
+    "pg": "^8.22.0",
+    "prompt-sync": "^4.2.0"
+  }
+}
